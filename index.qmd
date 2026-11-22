@@ -45,6 +45,10 @@ page-layout: article
   <ul class="hm-upd">
     <li>
       <span class="d">November 2026</span>
+      <span class="t">New IMF Working Paper: <a href="https://www.imf.org/en/publications/wp/issues/2026/11/20/sudden-stops-steady-remittances-581086">Sudden Stops, Steady Remittances</a>, with Jafet Baca-Obando, on whether remittances cushion output when external financing suddenly stops.</span>
+    </li>
+    <li>
+      <span class="d">November 2026</span>
       <span class="t">Presenting at the <strong>Southern Economic Association Annual Conference</strong> in Houston.</span>
     </li>
     <li>

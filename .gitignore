@@ -8,3 +8,5 @@ _site/
 
 # Source workbooks stay out of the public repo
 *.xlsx
+
+**/*.quarto_ipynb
