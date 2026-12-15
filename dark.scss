@@ -4,9 +4,9 @@
 // in custom.scss is driven by the seven CSS variables redefined below, so the
 // layout, type, and spacing are shared between the two themes.
 
-$font-family-sans-serif: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
-$font-family-monospace:  "IBM Plex Mono", ui-monospace, monospace;
-$headings-font-family:   "Archivo", "IBM Plex Sans", sans-serif;
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+$font-family-monospace:  ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+$headings-font-family:   -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
 
 $font-size-root: 16.5px;
 $body-bg:    #14171A;
