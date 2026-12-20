@@ -13,7 +13,7 @@ include-after-body:
 
     data-status   review | wp | forthcoming | published   (drives the filter chips)
     <div class="tag">      the label shown on the left. Add class "live" for amber
-                           (under review), "out" for blue (published/forthcoming).
+                           (under review or R&R), "out" for blue (published/forthcoming).
     <details>              the abstract.
     <div class="links">    PDF and journal links. For a PDF, put the file in files/
                            and link it as /files/your-file.pdf
@@ -50,7 +50,7 @@ include-after-body:
 
 <div class="filters" role="group" aria-label="Filter papers by status">
   <button class="chip" data-filter="all" aria-pressed="true">All</button>
-  <button class="chip" data-filter="review" aria-pressed="false">Under review</button>
+  <button class="chip" data-filter="review" aria-pressed="false">Under review / R&amp;R</button>
   <button class="chip" data-filter="wp" aria-pressed="false">Working papers</button>
   <button class="chip" data-filter="forthcoming" aria-pressed="false">Forthcoming</button>
   <button class="chip" data-filter="published" aria-pressed="false">Published</button>
@@ -77,13 +77,24 @@ include-after-body:
   <div class="group-label"><span>Working Papers and Work in Progress</span></div>
 
   <article class="paper" data-status="review">
-    <div class="tag live">Under review</div>
+    <div class="tag live">R&amp;R</div>
     <div>
-      <h3>The Fed Information Effect, Episode by Episode</h3>
-      <p class="note">Presented at the 94th Southern Economic Association Annual Conference</p>
-      <details><summary>Abstract</summary><p>The Fed information effect — whereby a policy tightening can signal Fed optimism and raise output and prices — appears at some FOMC meetings but not others. High-frequency studies classify individual meetings as information or policy surprises but cannot trace the macroeconomic dynamics of any single episode. Combining narrative sign restrictions with a systematic-monetary-policy SVAR, I recover episode-specific output and price responses for well-documented decisions from 1968 to 2025. The information channel is real but heterogeneous, largely muted, and increasingly rare, surviving only at genuine communication surprises. The results complement, rather than overturn, the response-to-news account of Bauer and Swanson.</p></details>
+      <h3>Room to Respond</h3>
+      <details><summary>Abstract</summary><p>When a financial crisis strikes, governments with room to act are believed to escape with smaller recessions, and one number dominates the assessment of that room: the ratio of public debt to GDP. Across 140 systemic banking crises since 1976, we find the ratio matters less, and differently, than the advice assumes. It adds nothing to crisis prediction once credit-boom symptoms are accounted for, and its association with severity is narrow, concentrated in advanced economies at long horizons and above 90 percent of GDP, while in emerging market and developing economies the average penalty at those horizons is demonstrably small, though tail outcomes are estimated less precisely. What debt does predict, strongly, is the response. Advanced economies entering a crisis with one standard deviation more debt tightened their budgets by more than four percentage points of GDP relative to low-debt peers. We therefore construct two indices, the transparent Policy Buffers Index and the outcome-based Effective Space Index, which carry information the ratio alone does not.</p></details>
       <div class="links">
-        <a href="/files/fed-information-effect-episode-by-episode.pdf">PDF</a>
+        <a href="/files/room-to-respond.pdf">PDF</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="paper" data-status="review">
+    <div class="tag live">R&amp;R</div>
+    <div>
+      <h3>Leaving the Farm, Skipping the Factory: Labor Reallocation and Productivity Growth in the Philippines</h3>
+      <p class="coauth">with Jesus C. Dumagan</p>
+      <details><summary>Abstract</summary><p>Between 2005 and 2025, agriculture&#x27;s share of Philippine employment fell from 36 to 20.5 percent, but the workers who left farming did not move into manufacturing, whose share also fell. We measure how much this pattern of reallocation contributed to aggregate labor productivity growth. Applying the generalized exactly additive decomposition to chain-linked volumes, we split the reallocation effect exactly into an exit effect, which values agriculture&#x27;s shrinking share of employment, and an absorption effect, which captures how the rest of the economy took up labor. Reallocation added 0.33 percentage points a year to productivity growth, 11 percent of the total. Exit added 0.67 points a year and absorption subtracted 0.34 points, three-quarters of it because manufacturing lost employment share. Vietnam gained more from reallocation mainly because its workers left agriculture faster. We also show that the traditional shift-share decomposition cannot be applied exactly to chain-linked volumes and that sectoral reallocation effects from fixed-base volumes depend on the base year.</p></details>
+      <div class="links">
+        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7570266">SSRN preprint</a>
       </div>
     </div>
   </article>
@@ -91,10 +102,11 @@ include-after-body:
   <article class="paper" data-status="review">
     <div class="tag live">Under review</div>
     <div>
-      <h3>Room to Respond</h3>
-      <details><summary>Abstract</summary><p>When a financial crisis strikes, governments with room to act are believed to escape with smaller recessions, and one number dominates the assessment of that room: the ratio of public debt to GDP. Across 140 systemic banking crises since 1976, we find the ratio matters less, and differently, than the advice assumes. It adds nothing to crisis prediction once credit-boom symptoms are accounted for, and its association with severity is narrow, concentrated in advanced economies at long horizons and above 90 percent of GDP, while in emerging market and developing economies the average penalty at those horizons is demonstrably small, though tail outcomes are estimated less precisely. What debt does predict, strongly, is the response. Advanced economies entering a crisis with one standard deviation more debt tightened their budgets by more than four percentage points of GDP relative to low-debt peers. We therefore construct two indices, the transparent Policy Buffers Index and the outcome-based Effective Space Index, which carry information the ratio alone does not.</p></details>
+      <h3>The Fed Information Effect, Episode by Episode</h3>
+      <p class="note">Presented at the 94th Southern Economic Association Annual Conference</p>
+      <details><summary>Abstract</summary><p>The Fed information effect — whereby a policy tightening can signal Fed optimism and raise output and prices — appears at some FOMC meetings but not others. High-frequency studies classify individual meetings as information or policy surprises but cannot trace the macroeconomic dynamics of any single episode. Combining narrative sign restrictions with a systematic-monetary-policy SVAR, I recover episode-specific output and price responses for well-documented decisions from 1968 to 2025. The information channel is real but heterogeneous, largely muted, and increasingly rare, surviving only at genuine communication surprises. The results complement, rather than overturn, the response-to-news account of Bauer and Swanson.</p></details>
       <div class="links">
-        <a href="/files/room-to-respond.pdf">PDF</a>
+        <a href="/files/fed-information-effect-episode-by-episode.pdf">PDF</a>
       </div>
     </div>
   </article>
@@ -152,18 +164,6 @@ include-after-body:
         <!-- Draft is marked preliminary — "do not cite or circulate without permission".
              When you are ready to post it publicly, uncomment:
         <a href="/files/bad-tails-bad-times.pdf">PDF</a> -->
-      </div>
-    </div>
-  </article>
-
-  <article class="paper" data-status="review">
-    <div class="tag live">Under review</div>
-    <div>
-      <h3>Leaving the Farm, Skipping the Factory: Labor Reallocation and Productivity Growth in the Philippines</h3>
-      <p class="coauth">with Jesus C. Dumagan</p>
-      <details><summary>Abstract</summary><p>Between 2005 and 2025, agriculture&#x27;s share of Philippine employment fell from 36 to 20.5 percent, but the workers who left farming did not move into manufacturing, whose share also fell. We measure how much this pattern of reallocation contributed to aggregate labor productivity growth. Applying the generalized exactly additive decomposition to chain-linked volumes, we split the reallocation effect exactly into an exit effect, which values agriculture&#x27;s shrinking share of employment, and an absorption effect, which captures how the rest of the economy took up labor. Reallocation added 0.33 percentage points a year to productivity growth, 11 percent of the total. Exit added 0.67 points a year and absorption subtracted 0.34 points, three-quarters of it because manufacturing lost employment share. Vietnam gained more from reallocation mainly because its workers left agriculture faster. We also show that the traditional shift-share decomposition cannot be applied exactly to chain-linked volumes and that sectoral reallocation effects from fixed-base volumes depend on the base year.</p></details>
-      <div class="links">
-        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7570266">SSRN preprint</a>
       </div>
     </div>
   </article>

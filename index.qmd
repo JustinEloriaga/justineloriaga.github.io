@@ -86,7 +86,7 @@ page-layout: article
   </article>
 
   <article class="hm-pap">
-    <span class="st live">Under review</span>
+    <span class="st live">R&amp;R</span>
     <div>
       <h3>Room to Respond</h3>
       <p class="co">Two indices of policy space</p>
