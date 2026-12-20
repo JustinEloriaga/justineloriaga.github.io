@@ -168,18 +168,6 @@ include-after-body:
     </div>
   </article>
 
-  <article class="paper" data-status="forthcoming">
-    <div class="tag">Forthcoming</div>
-    <div>
-      <h3>Term-at-Risk Estimation for the Philippines</h3>
-      <p class="coauth">Accepted, Asia Pacific Social Science Review</p>
-      <details><summary>Abstract</summary><p>Understanding the movements of the yields on key government securities and the risks associated with the downside of the distribution of the yield curve are crucial to understanding the movements of the markets influenced by short-term rates. Moreover, understanding how macrofinancial factors and domestic financial conditions can be linked to these yields is a crucial linkage which can deepen understanding on the transmissions and spillovers from the financial markets toward key economic variables. This study seeks to propose and implement a framework that quantifies the risks associated with the downside of yields and estimate a yield curve with these tail risks considered. Moreover, the framework can be used as a scenario analysis tool on seeing changes in the yield curve given changes in macrofinancial conditions in the economy.</p></details>
-      <div class="links">
-        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3834169">SSRN preprint</a>
-      </div>
-    </div>
-  </article>
-
   <article class="paper" data-status="review">
     <div class="tag live">Under review</div>
     <div>
@@ -298,6 +286,19 @@ include-after-body:
 
 <div class="group">
   <div class="group-label"><span>Published</span><span>Peer reviewed</span></div>
+
+  <article class="paper" data-status="published">
+    <div class="tag out">2026</div>
+    <div>
+      <h3>Term at Risk Estimation: Results for the Philippines</h3>
+      <p class="coauth">Asia-Pacific Social Science Review 26(4)</p>
+      <details><summary>Abstract</summary><p>Understanding movements in yields on key government securities and the risks associated with the downside of the distribution of the yield curve are crucial to understanding market movements influenced by short-term rates. Moreover, understanding how macrofinancial factors and domestic financial conditions are linked to these yields is crucial and can deepen understanding of the transmissions and spillovers from the financial markets to key economic variables. This study proposes and implements a framework that quantifies the risks associated with the downside of yields and estimates a yield curve that accounts for these tail risks. Moreover, the framework can be used as a scenario analysis tool to see changes in the yield curve in response to changes in macrofinancial conditions in the economy.</p></details>
+      <div class="links">
+        <a href="https://doi.org/10.59588/2350-8329.1628">Read article</a>
+        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3834169">SSRN preprint</a>
+      </div>
+    </div>
+  </article>
 
   <article class="paper" data-status="published">
     <div class="tag out">2026</div>
