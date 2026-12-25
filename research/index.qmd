@@ -65,9 +65,11 @@ include-after-body:
     <div>
       <h3>Sudden Stops, Steady Remittances</h3>
       <p class="coauth">with <a href="https://www.jbacaob.com">Jafet Baca</a> · IMF Working Paper No. 2026/248, November 2026</p>
+      <p class="note">Companion VoxEU column: Migrant transfers as crisis insurance, December 2026</p>
       <details><summary>Abstract</summary><p>Do remittances cushion output when external financing suddenly stops, and is any cushion specific to genuine financing crises rather than ordinary external adjustment? Using an annual country panel for 1980 to 2022, we estimate pooled state-dependent local projections that let the remittance cushion differ across two event concepts, Bianchi–Mendoza sudden stops and broader threshold current account reversals. A one standard deviation increase in a country&#x27;s long-run remittance share is associated with a real GDP response about 3.9 percentage points stronger in sudden stops than in reversals that are not sudden stops. The gap is front-loaded, it is not preceded by a differential pre-trend, and it survives deeper pre-crisis controls, event-level matching, exposure measures that use only information available before each event, and interactions of the events with other pre-crisis characteristics. The evidence is consistent with remittances acting as tail insurance in true financing crises rather than as a general cushion in any large current account adjustment.</p></details>
       <div class="links">
         <a href="https://www.imf.org/en/publications/wp/issues/2026/11/20/sudden-stops-steady-remittances-581086">IMF Working Paper</a>
+        <a href="https://cepr.org/voxeu/columns/sudden-stops-steady-remittances-migrant-transfers-crisis-insurance">VoxEU column</a>
       </div>
     </div>
   </article>

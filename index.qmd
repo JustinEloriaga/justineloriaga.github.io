@@ -48,16 +48,16 @@ page-layout: article
       <span class="t">Published: <a href="https://doi.org/10.59588/2350-8329.1628">Term at Risk Estimation: Results for the Philippines</a>, in the <em>Asia-Pacific Social Science Review</em>.</span>
     </li>
     <li>
+      <span class="d">December 2026</span>
+      <span class="t">New VoxEU column: <a href="https://cepr.org/voxeu/columns/sudden-stops-steady-remittances-migrant-transfers-crisis-insurance">Migrant transfers as crisis insurance</a>, with Jafet Baca, based on our IMF Working Paper.</span>
+    </li>
+    <li>
       <span class="d">November 2026</span>
       <span class="t">New IMF Working Paper: <a href="https://www.imf.org/en/publications/wp/issues/2026/11/20/sudden-stops-steady-remittances-581086">Sudden Stops, Steady Remittances</a>, with Jafet Baca, on whether remittances cushion output when external financing suddenly stops.</span>
     </li>
     <li>
       <span class="d">November 2026</span>
       <span class="t">Presented at the <strong>Southern Economic Association Annual Conference</strong> in Houston.</span>
-    </li>
-    <li>
-      <span class="d">October 2026</span>
-      <span class="t">New draft: <a href="/research/">The Fed&#x27;s Footprint on House Prices</a>, on whether the two-month reporting lag in house prices constrains monetary policy.</span>
     </li>
   </ul>
 </section>
